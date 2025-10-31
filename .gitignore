@@ -1,0 +1,23 @@
+# Root .gitignore for Restoran workspace
+
+# .NET
+bin/
+obj/
+*.user
+*.lock.json
+publish/
+Backend/RestaurantApi/appsettings.Development.json
+
+# Keep local secrets and backups out
+Backend/RestaurantApi/appsettings.json.bak
+
+# Node / Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.env
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
