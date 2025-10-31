@@ -1,0 +1,10 @@
+namespace RestaurantApi.Models;
+public class Reservation
+{
+    public int Id { get; set; }
+    public int UserId { get; set; }
+    public string CustomerName { get; set; } = string.Empty;
+    public DateTime ReservationDate { get; set; }
+    public int NumberOfGuests { get; set; }
+    public string Status { get; set; } = "Pending";
+}
